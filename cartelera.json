@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-02",
+  "actualizado": "2026-12-03",
   "lugares": {
     "tbb": {
       "nombre": "Teatro Biobío",
@@ -79,6 +79,28 @@
       "fecha": "2026-12-05",
       "hora": "15:00",
       "lugar": "tbb",
+      "sala": "Sala Principal / Teatro Biobio",
+      "titulo": "Ensayo abierto - Ballet Nacional Chileno",
+      "detalle": "",
+      "tipo": "Danza",
+      "precio": "Gratis",
+      "url": "https://ticketplus.cl/events/ensayo-abierto-ballet-nacional-chileno"
+    },
+    {
+      "fecha": "2026-12-05",
+      "hora": "15:00",
+      "lugar": "tbb",
+      "sala": "Sala Principal",
+      "titulo": "Ensayo abierto: mira de cerca cómo se prepara el Ballet Nacional Chileno antes de subir a escena",
+      "detalle": "",
+      "tipo": "Danza",
+      "precio": "Gratis",
+      "url": "https://teatrobiobio.cl/ensayo-abierto-mira-de-cerca-como-se-prepara-el-ballet-nacional-chileno-antes-de-subir-a-escena/"
+    },
+    {
+      "fecha": "2026-12-05",
+      "hora": "15:00",
+      "lugar": "tbb",
       "sala": "Café TBB",
       "titulo": "Taller Correo TBBitos",
       "detalle": "",
@@ -151,19 +173,31 @@
       "tipo": "",
       "precio": "Gratis",
       "url": "https://ticketplus.cl/events/derivados"
+    },
+    {
+      "fecha": "2026-12-08",
+      "hora": "18:00",
+      "lugar": "tbb",
+      "sala": "Sala de Cámara",
+      "titulo": "Derivados: experiencia creativa, taller de Teatroterapia",
+      "detalle": "",
+      "tipo": "Teatro",
+      "precio": "Gratis",
+      "url": "https://teatrobiobio.cl/derivados-experiencia-creativa-taller-de-teatroterapia/"
+    },
+    {
+      "fecha": "2026-12-09",
+      "hora": "18:00",
+      "lugar": "ucsc",
+      "sala": "Sala de Exposiciones, Centro de Extensión UCSC",
+      "titulo": "Lanzamiento del libro 100 años de radio, 100 mujeres al aire",
+      "detalle": "Dirección de Género y Ediciones UCSC",
+      "tipo": "",
+      "precio": "",
+      "url": "https://ucsc.cl/eventos/lanzamiento-del-libro-100-anos-de-radio-100-mujeres-al-aire/"
     }
   ],
   "exposiciones": [
-    {
-      "lugar": "tbb",
-      "titulo": "Textos negros",
-      "detalle": "Pablo Langlois · Hall Principal",
-      "desde": "2026-10-09",
-      "hasta": "2026-12-02",
-      "horario": "",
-      "precio": "Gratis",
-      "url": "https://teatrobiobio.cl/pinturas-negras-textos-negros/"
-    },
     {
       "lugar": "gh",
       "titulo": "Historia de Concepción en dioramas",
@@ -223,11 +257,11 @@
     "Ticketmaster: Funny Games": "https://www.ticketmaster.cl/event/lunes-cinematograficos-teatro-universidad-de-concepcion-funny-games: HTTP 403",
     "Ticketmaster: Romeo + Julieta": "https://www.ticketmaster.cl/event/lunes-cinematograficos-teatro-universidad-de-concepcion-romeo-y-julieta: HTTP 403",
     "Ticketmaster: Contrapulso": "https://www.ticketmaster.cl/event/concierto-d-camara-contrapulso: HTTP 403",
-    "Ticketplus/Corcudec": "ok: 5 funciones, 0 exposiciones",
-    "Teatro Biobío (sitio)": "ok: 2 funciones, 1 exposiciones",
-    "UCSC": "ok: 2 funciones, 0 exposiciones",
+    "Ticketplus/Corcudec": "ok: 6 funciones, 0 exposiciones",
+    "Teatro Biobío (sitio)": "ok: 4 funciones, 0 exposiciones",
+    "UCSC": "ok: 3 funciones, 0 exposiciones",
     "Casa del Arte UdeC": "error: https://pinacoteca.udec.cl/wp-json/wp/v2/expos_pinacoteca?per_page=30&_fields=id,title,content,link,class_list: fetch failed",
-    "Alianza Francesa (API)": "no disponible: https://www.afconcepcion.cl/wp-json/tribe/events/v1/events?start_date=2026-12-02&end_date=2026-12-08%2023:59&per_page=50: HTTP 404",
+    "Alianza Francesa (API)": "no disponible: https://www.afconcepcion.cl/wp-json/tribe/events/v1/events?start_date=2026-12-03&end_date=2026-12-09%2023:59&per_page=50: HTTP 404",
     "Alianza Francesa": "ok: 1 funciones, 0 exposiciones",
     "Galería de la Historia": "ok: 0 funciones, 2 exposiciones",
     "Agenda concepcioncultural.cl": "ok: 1 funciones en el Teatro UdeC, 1 nuevas"
