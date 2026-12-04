@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-03",
+  "actualizado": "2026-12-04",
   "lugares": {
     "tbb": {
       "nombre": "Teatro Biobío",
@@ -31,17 +31,6 @@
     }
   },
   "eventos": [
-    {
-      "fecha": "2026-12-03",
-      "hora": "20:00",
-      "lugar": "tbb",
-      "sala": "Sala de Cámara",
-      "titulo": "Neurofuga",
-      "detalle": "",
-      "tipo": "",
-      "precio": "$4.428",
-      "url": "https://ticketplus.cl/events/neurofuga-2026-12-03-20-00-00-0300"
-    },
     {
       "fecha": "2026-12-04",
       "hora": "10:00",
@@ -195,6 +184,17 @@
       "tipo": "",
       "precio": "",
       "url": "https://ucsc.cl/eventos/lanzamiento-del-libro-100-anos-de-radio-100-mujeres-al-aire/"
+    },
+    {
+      "fecha": "2026-12-10",
+      "hora": "19:00",
+      "lugar": "tbb",
+      "sala": "Sala Principal",
+      "titulo": "La ciudad se parte en dos",
+      "detalle": "",
+      "tipo": "",
+      "precio": "Gratis",
+      "url": "https://ticketplus.cl/events/la-ciudad-se-parte-en-dos"
     }
   ],
   "exposiciones": [
@@ -261,7 +261,7 @@
     "Teatro Biobío (sitio)": "ok: 4 funciones, 0 exposiciones",
     "UCSC": "ok: 3 funciones, 0 exposiciones",
     "Casa del Arte UdeC": "error: https://pinacoteca.udec.cl/wp-json/wp/v2/expos_pinacoteca?per_page=30&_fields=id,title,content,link,class_list: fetch failed",
-    "Alianza Francesa (API)": "no disponible: https://www.afconcepcion.cl/wp-json/tribe/events/v1/events?start_date=2026-12-03&end_date=2026-12-09%2023:59&per_page=50: HTTP 404",
+    "Alianza Francesa (API)": "no disponible: https://www.afconcepcion.cl/wp-json/tribe/events/v1/events?start_date=2026-12-04&end_date=2026-12-10%2023:59&per_page=50: HTTP 404",
     "Alianza Francesa": "ok: 1 funciones, 0 exposiciones",
     "Galería de la Historia": "ok: 0 funciones, 2 exposiciones",
     "Agenda concepcioncultural.cl": "ok: 1 funciones en el Teatro UdeC, 1 nuevas"
