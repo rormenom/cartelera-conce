@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-06",
+  "actualizado": "2026-12-07",
   "lugares": {
     "tbb": {
       "nombre": "Teatro Biobío",
@@ -41,17 +41,6 @@
       "tipo": "",
       "precio": "Gratis",
       "url": "https://ticketplus.cl/events/derivados"
-    },
-    {
-      "fecha": "2026-12-08",
-      "hora": "18:00",
-      "lugar": "tbb",
-      "sala": "Sala de Cámara",
-      "titulo": "Derivados: experiencia creativa, taller de Teatroterapia",
-      "detalle": "",
-      "tipo": "Teatro",
-      "precio": "Gratis",
-      "url": "https://teatrobiobio.cl/derivados-experiencia-creativa-taller-de-teatroterapia/"
     },
     {
       "fecha": "2026-12-09",
@@ -96,17 +85,6 @@
       "tipo": "Música",
       "precio": "",
       "url": "https://ucsc.cl/eventos/concierto-entre-cuerdas-y-melodias/"
-    },
-    {
-      "fecha": "2026-12-12",
-      "hora": "15:00",
-      "lugar": "tbb",
-      "sala": "Café TBB",
-      "titulo": "Taller Entre telones y bordados",
-      "detalle": "",
-      "tipo": "",
-      "precio": "",
-      "url": "https://teatrobiobio.cl/taller-entre-telones-y-bordados/"
     }
   ],
   "exposiciones": [
@@ -170,10 +148,10 @@
     "Ticketmaster: Romeo + Julieta": "https://www.ticketmaster.cl/event/lunes-cinematograficos-teatro-universidad-de-concepcion-romeo-y-julieta: HTTP 403",
     "Ticketmaster: Contrapulso": "https://www.ticketmaster.cl/event/concierto-d-camara-contrapulso: HTTP 403",
     "Ticketplus/Corcudec": "ok: 2 funciones, 0 exposiciones",
-    "Teatro Biobío (sitio)": "ok: 2 funciones, 0 exposiciones",
+    "Teatro Biobío (sitio)": "error: https://teatrobiobio.cl/wp-json/wp/v2/posts?per_page=50&orderby=modified&_fields=id,title,content,link,categories,modified: fetch failed",
     "UCSC": "ok: 2 funciones, 0 exposiciones",
     "Casa del Arte UdeC": "error: https://pinacoteca.udec.cl/wp-json/wp/v2/expos_pinacoteca?per_page=30&_fields=id,title,content,link,class_list: fetch failed",
-    "Alianza Francesa (API)": "no disponible: https://www.afconcepcion.cl/wp-json/tribe/events/v1/events?start_date=2026-12-06&end_date=2026-12-12%2023:59&per_page=50: HTTP 404",
+    "Alianza Francesa (API)": "no disponible: https://www.afconcepcion.cl/wp-json/tribe/events/v1/events?start_date=2026-12-07&end_date=2026-12-13%2023:59&per_page=50: HTTP 404",
     "Alianza Francesa": "ok: 1 funciones, 0 exposiciones",
     "Galería de la Historia": "ok: 0 funciones, 2 exposiciones",
     "Agenda concepcioncultural.cl": "ok: 0 funciones en el Teatro UdeC, 0 nuevas"
