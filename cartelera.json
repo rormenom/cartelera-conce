@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-07",
+  "actualizado": "2026-12-08",
   "lugares": {
     "tbb": {
       "nombre": "Teatro Biobío",
@@ -43,6 +43,17 @@
       "url": "https://ticketplus.cl/events/derivados"
     },
     {
+      "fecha": "2026-12-08",
+      "hora": "18:00",
+      "lugar": "tbb",
+      "sala": "Sala de Cámara",
+      "titulo": "Derivados: experiencia creativa, taller de Teatroterapia",
+      "detalle": "",
+      "tipo": "Teatro",
+      "precio": "Gratis",
+      "url": "https://teatrobiobio.cl/derivados-experiencia-creativa-taller-de-teatroterapia/"
+    },
+    {
       "fecha": "2026-12-09",
       "hora": "18:00",
       "lugar": "ucsc",
@@ -76,6 +87,17 @@
       "url": "https://www.afconcepcion.cl/eventos/"
     },
     {
+      "fecha": "2026-12-11",
+      "hora": "19:00",
+      "lugar": "tbb",
+      "sala": "Sala Principal",
+      "titulo": "Cleo",
+      "detalle": "",
+      "tipo": "",
+      "precio": "Gratis",
+      "url": "https://teatrobiobio.cl/cleo/"
+    },
+    {
       "fecha": "2026-12-12",
       "hora": "12:00",
       "lugar": "ucsc",
@@ -85,6 +107,28 @@
       "tipo": "Música",
       "precio": "",
       "url": "https://ucsc.cl/eventos/concierto-entre-cuerdas-y-melodias/"
+    },
+    {
+      "fecha": "2026-12-12",
+      "hora": "15:00",
+      "lugar": "tbb",
+      "sala": "Café TBB",
+      "titulo": "Taller Entre telones y bordados",
+      "detalle": "",
+      "tipo": "",
+      "precio": "",
+      "url": "https://teatrobiobio.cl/taller-entre-telones-y-bordados/"
+    },
+    {
+      "fecha": "2026-12-12",
+      "hora": "19:00",
+      "lugar": "tbb",
+      "sala": "Sala Principal",
+      "titulo": "Saludos desde Marte",
+      "detalle": "",
+      "tipo": "",
+      "precio": "Gratis",
+      "url": "https://teatrobiobio.cl/saludos-desde-marte/"
     }
   ],
   "exposiciones": [
@@ -140,7 +184,8 @@
     }
   ],
   "notas": [
-    "Casa del Arte UdeC: su sitio no respondió hoy; se muestra la última información disponible."
+    "Casa del Arte UdeC: su sitio no respondió hoy; se muestra la última información disponible.",
+    "Alianza Francesa: su sitio no respondió hoy; se muestra la última información disponible."
   ],
   "_diagnostico": {
     "Ticketmaster: Once": "https://www.ticketmaster.cl/event/lunes-cinematograficos-teatro-universidad-de-concepcion-once: HTTP 403",
@@ -148,11 +193,11 @@
     "Ticketmaster: Romeo + Julieta": "https://www.ticketmaster.cl/event/lunes-cinematograficos-teatro-universidad-de-concepcion-romeo-y-julieta: HTTP 403",
     "Ticketmaster: Contrapulso": "https://www.ticketmaster.cl/event/concierto-d-camara-contrapulso: HTTP 403",
     "Ticketplus/Corcudec": "ok: 2 funciones, 0 exposiciones",
-    "Teatro Biobío (sitio)": "error: https://teatrobiobio.cl/wp-json/wp/v2/posts?per_page=50&orderby=modified&_fields=id,title,content,link,categories,modified: fetch failed",
+    "Teatro Biobío (sitio)": "ok: 4 funciones, 0 exposiciones",
     "UCSC": "ok: 2 funciones, 0 exposiciones",
     "Casa del Arte UdeC": "error: https://pinacoteca.udec.cl/wp-json/wp/v2/expos_pinacoteca?per_page=30&_fields=id,title,content,link,class_list: fetch failed",
-    "Alianza Francesa (API)": "no disponible: https://www.afconcepcion.cl/wp-json/tribe/events/v1/events?start_date=2026-12-07&end_date=2026-12-13%2023:59&per_page=50: HTTP 404",
-    "Alianza Francesa": "ok: 1 funciones, 0 exposiciones",
+    "Alianza Francesa (API)": "no disponible: https://www.afconcepcion.cl/wp-json/tribe/events/v1/events?start_date=2026-12-08&end_date=2026-12-14%2023:59&per_page=50: fetch failed",
+    "Alianza Francesa": "error: https://www.afconcepcion.cl/eventos/: fetch failed",
     "Galería de la Historia": "ok: 0 funciones, 2 exposiciones",
     "Agenda concepcioncultural.cl": "ok: 0 funciones en el Teatro UdeC, 0 nuevas"
   },
