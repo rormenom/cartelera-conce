@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-12",
+  "actualizado": "2026-12-13",
   "lugares": {
     "tbb": {
       "nombre": "Teatro Biobío",
@@ -31,39 +31,6 @@
     }
   },
   "eventos": [
-    {
-      "fecha": "2026-12-12",
-      "hora": "12:00",
-      "lugar": "ucsc",
-      "sala": "Teatro UCSC",
-      "titulo": "Entre cuerdas y melodías",
-      "detalle": "",
-      "tipo": "Música",
-      "precio": "",
-      "url": "https://ucsc.cl/eventos/concierto-entre-cuerdas-y-melodias/"
-    },
-    {
-      "fecha": "2026-12-12",
-      "hora": "15:00",
-      "lugar": "tbb",
-      "sala": "Café TBB",
-      "titulo": "Taller Entre telones y bordados",
-      "detalle": "",
-      "tipo": "",
-      "precio": "",
-      "url": "https://teatrobiobio.cl/taller-entre-telones-y-bordados/"
-    },
-    {
-      "fecha": "2026-12-12",
-      "hora": "19:00",
-      "lugar": "tbb",
-      "sala": "Sala Principal",
-      "titulo": "Saludos desde Marte",
-      "detalle": "",
-      "tipo": "",
-      "precio": "Gratis",
-      "url": "https://teatrobiobio.cl/saludos-desde-marte/"
-    },
     {
       "fecha": "2026-12-15",
       "hora": "19:00",
@@ -129,6 +96,39 @@
       "tipo": "Teatro",
       "precio": "",
       "url": "https://ucsc.cl/eventos/obra-la-isla-desierta-con-el-elenco-de-teatro-de-trabajadores-y-alumni-ucsc/"
+    },
+    {
+      "fecha": "2026-12-19",
+      "hora": "19:00",
+      "lugar": "tbb",
+      "sala": "Sala Principal",
+      "titulo": "La Cenicienta - Ballet de la Corporación Cultural Municipal de los Ángeles",
+      "detalle": "",
+      "tipo": "Danza",
+      "precio": "$11.071 – $22.142",
+      "url": "https://ticketplus.cl/events/la-cenicienta-2026-12-19-19-00-00-0300"
+    },
+    {
+      "fecha": "2026-12-19",
+      "hora": "19:00",
+      "lugar": "af",
+      "sala": "Sala de teatro",
+      "titulo": "Documental Bremen",
+      "detalle": "Bremen",
+      "tipo": "Música",
+      "precio": "",
+      "url": "https://www.afconcepcion.cl/eventos/"
+    },
+    {
+      "fecha": "2026-12-19",
+      "hora": "20:00",
+      "lugar": "tbb",
+      "sala": "Sala de Cámara",
+      "titulo": "Carmen Hamlet",
+      "detalle": "",
+      "tipo": "",
+      "precio": "$5.536 – $7.750",
+      "url": "https://ticketplus.cl/events/carmen-hamlet-diciembre"
     }
   ],
   "exposiciones": [
@@ -191,12 +191,12 @@
     "Ticketmaster: Funny Games": "https://www.ticketmaster.cl/event/lunes-cinematograficos-teatro-universidad-de-concepcion-funny-games: HTTP 403",
     "Ticketmaster: Romeo + Julieta": "https://www.ticketmaster.cl/event/lunes-cinematograficos-teatro-universidad-de-concepcion-romeo-y-julieta: HTTP 403",
     "Ticketmaster: Contrapulso": "https://www.ticketmaster.cl/event/concierto-d-camara-contrapulso: HTTP 403",
-    "Ticketplus/Corcudec": "ok: 2 funciones, 0 exposiciones",
-    "Teatro Biobío (sitio)": "ok: 2 funciones, 0 exposiciones",
-    "UCSC": "ok: 4 funciones, 0 exposiciones",
+    "Ticketplus/Corcudec": "ok: 4 funciones, 0 exposiciones",
+    "Teatro Biobío (sitio)": "ok: 0 funciones, 0 exposiciones",
+    "UCSC": "ok: 3 funciones, 0 exposiciones",
     "Casa del Arte UdeC": "error: https://pinacoteca.udec.cl/wp-json/wp/v2/expos_pinacoteca?per_page=30&_fields=id,title,content,link,class_list: fetch failed",
-    "Alianza Francesa (API)": "no disponible: https://www.afconcepcion.cl/wp-json/tribe/events/v1/events?start_date=2026-12-12&end_date=2026-12-18%2023:59&per_page=50: HTTP 404",
-    "Alianza Francesa": "ok: 1 funciones, 0 exposiciones",
+    "Alianza Francesa (API)": "no disponible: https://www.afconcepcion.cl/wp-json/tribe/events/v1/events?start_date=2026-12-13&end_date=2026-12-19%2023:59&per_page=50: HTTP 404",
+    "Alianza Francesa": "ok: 2 funciones, 0 exposiciones",
     "Galería de la Historia": "ok: 0 funciones, 2 exposiciones",
     "Agenda concepcioncultural.cl": "ok: 0 funciones en el Teatro UdeC, 0 nuevas"
   },
