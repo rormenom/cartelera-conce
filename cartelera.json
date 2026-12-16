@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-15",
+  "actualizado": "2026-12-16",
   "lugares": {
     "tbb": {
       "nombre": "Teatro Biobío",
@@ -32,51 +32,7 @@
   },
   "eventos": [
     {
-      "fecha": "2026-12-15",
-      "hora": "19:00",
-      "lugar": "af",
-      "sala": "Sala de teatro",
-      "titulo": "Ciclo de cine Pensar Sentir Mostrar",
-      "detalle": "Borgo",
-      "tipo": "Cine",
-      "precio": "Gratis",
-      "url": "https://www.afconcepcion.cl/eventos/"
-    },
-    {
-      "fecha": "2026-12-15",
-      "hora": "19:30",
-      "lugar": "ucsc",
-      "sala": "Teatro UCSC",
-      "titulo": "Encuentro coral de Navidad",
-      "detalle": "",
-      "tipo": "",
-      "precio": "",
-      "url": "https://ucsc.cl/eventos/encuentro-coral-de-navidad/"
-    },
-    {
       "fecha": "2026-12-17",
-      "hora": "20:00",
-      "lugar": "tbb",
-      "sala": "Sala de Cámara",
-      "titulo": "Carmen Hamlet",
-      "detalle": "",
-      "tipo": "",
-      "precio": "$5.536 – $7.750",
-      "url": "https://ticketplus.cl/events/carmen-hamlet-diciembre"
-    },
-    {
-      "fecha": "2026-12-17",
-      "hora": "20:00",
-      "lugar": "ucsc",
-      "sala": "Teatro UCSC",
-      "titulo": "Concierto de Jazz “Ecos del Sur”",
-      "detalle": "",
-      "tipo": "Música",
-      "precio": "",
-      "url": "https://ucsc.cl/eventos/concierto-de-jazz-ecos-del-sur/"
-    },
-    {
-      "fecha": "2026-12-18",
       "hora": "20:00",
       "lugar": "tbb",
       "sala": "Sala de Cámara",
@@ -89,13 +45,13 @@
     {
       "fecha": "2026-12-18",
       "hora": "20:00",
-      "lugar": "ucsc",
-      "sala": "Teatro UCSC",
-      "titulo": "Obra “La isla desierta” con el elenco de Teatro de trabajadores y Alumni UCSC",
+      "lugar": "tbb",
+      "sala": "Sala de Cámara",
+      "titulo": "Carmen Hamlet",
       "detalle": "",
-      "tipo": "Teatro",
-      "precio": "",
-      "url": "https://ucsc.cl/eventos/obra-la-isla-desierta-con-el-elenco-de-teatro-de-trabajadores-y-alumni-ucsc/"
+      "tipo": "",
+      "precio": "$5.536 – $7.750",
+      "url": "https://ticketplus.cl/events/carmen-hamlet-diciembre"
     },
     {
       "fecha": "2026-12-19",
@@ -129,6 +85,17 @@
       "tipo": "",
       "precio": "$5.536 – $7.750",
       "url": "https://ticketplus.cl/events/carmen-hamlet-diciembre"
+    },
+    {
+      "fecha": "2026-12-22",
+      "hora": "19:00",
+      "lugar": "tbb",
+      "sala": "Sala de Cámara",
+      "titulo": "HEDERA: Sin lugar a dudas",
+      "detalle": "",
+      "tipo": "",
+      "precio": "$4.428",
+      "url": "https://ticketplus.cl/events/hedera-sin-lugar-a-dudas"
     }
   ],
   "exposiciones": [
@@ -192,11 +159,11 @@
     "Ticketmaster: Funny Games": "https://www.ticketmaster.cl/event/lunes-cinematograficos-teatro-universidad-de-concepcion-funny-games: HTTP 403",
     "Ticketmaster: Romeo + Julieta": "https://www.ticketmaster.cl/event/lunes-cinematograficos-teatro-universidad-de-concepcion-romeo-y-julieta: HTTP 403",
     "Ticketmaster: Contrapulso": "https://www.ticketmaster.cl/event/concierto-d-camara-contrapulso: HTTP 403",
-    "Ticketplus/Corcudec": "ok: 4 funciones, 0 exposiciones",
+    "Ticketplus/Corcudec": "ok: 5 funciones, 0 exposiciones",
     "Teatro Biobío (sitio)": "ok: 0 funciones, 0 exposiciones",
-    "UCSC": "ok: 3 funciones, 0 exposiciones",
+    "UCSC": "ok: 0 funciones, 0 exposiciones",
     "Casa del Arte UdeC": "error: https://pinacoteca.udec.cl/wp-json/wp/v2/expos_pinacoteca?per_page=30&_fields=id,title,content,link,class_list: fetch failed",
-    "Alianza Francesa (API)": "no disponible: https://www.afconcepcion.cl/wp-json/tribe/events/v1/events?start_date=2026-12-15&end_date=2026-12-21%2023:59&per_page=50: fetch failed",
+    "Alianza Francesa (API)": "no disponible: https://www.afconcepcion.cl/wp-json/tribe/events/v1/events?start_date=2026-12-16&end_date=2026-12-22%2023:59&per_page=50: fetch failed",
     "Alianza Francesa": "error: https://www.afconcepcion.cl/eventos/: fetch failed",
     "Galería de la Historia": "ok: 0 funciones, 2 exposiciones",
     "Agenda concepcioncultural.cl": "ok: 0 funciones en el Teatro UdeC, 0 nuevas"
