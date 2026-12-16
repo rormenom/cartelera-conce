@@ -43,6 +43,17 @@
       "url": "https://ticketplus.cl/events/carmen-hamlet-diciembre"
     },
     {
+      "fecha": "2026-12-17",
+      "hora": "20:00",
+      "lugar": "ucsc",
+      "sala": "Teatro UCSC",
+      "titulo": "Concierto de Jazz “Ecos del Sur”",
+      "detalle": "",
+      "tipo": "Música",
+      "precio": "",
+      "url": "https://ucsc.cl/eventos/concierto-de-jazz-ecos-del-sur/"
+    },
+    {
       "fecha": "2026-12-18",
       "hora": "20:00",
       "lugar": "tbb",
@@ -52,6 +63,17 @@
       "tipo": "",
       "precio": "$5.536 – $7.750",
       "url": "https://ticketplus.cl/events/carmen-hamlet-diciembre"
+    },
+    {
+      "fecha": "2026-12-18",
+      "hora": "20:00",
+      "lugar": "ucsc",
+      "sala": "Teatro UCSC",
+      "titulo": "Obra “La isla desierta” con el elenco de Teatro de trabajadores y Alumni UCSC",
+      "detalle": "",
+      "tipo": "Teatro",
+      "precio": "",
+      "url": "https://ucsc.cl/eventos/obra-la-isla-desierta-con-el-elenco-de-teatro-de-trabajadores-y-alumni-ucsc/"
     },
     {
       "fecha": "2026-12-19",
@@ -161,7 +183,7 @@
     "Ticketmaster: Contrapulso": "https://www.ticketmaster.cl/event/concierto-d-camara-contrapulso: HTTP 403",
     "Ticketplus/Corcudec": "ok: 5 funciones, 0 exposiciones",
     "Teatro Biobío (sitio)": "ok: 0 funciones, 0 exposiciones",
-    "UCSC": "ok: 0 funciones, 0 exposiciones",
+    "UCSC": "ok: 2 funciones, 0 exposiciones",
     "Casa del Arte UdeC": "error: https://pinacoteca.udec.cl/wp-json/wp/v2/expos_pinacoteca?per_page=30&_fields=id,title,content,link,class_list: fetch failed",
     "Alianza Francesa (API)": "no disponible: https://www.afconcepcion.cl/wp-json/tribe/events/v1/events?start_date=2026-12-16&end_date=2026-12-22%2023:59&per_page=50: fetch failed",
     "Alianza Francesa": "error: https://www.afconcepcion.cl/eventos/: fetch failed",
