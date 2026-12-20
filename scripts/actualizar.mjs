@@ -18,7 +18,7 @@ import path from "node:path";
 const RAIZ = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
 const SALIDA = path.join(RAIZ, "cartelera.json");
 const MANUAL = path.join(RAIZ, "manual.json");
-const DIAS = 7;
+const DIAS = 14; // se guardan 14 días; la página muestra siempre hoy + 6, aunque la actualización se atrase
 const UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130 Safari/537.36";
 const FIXTURES = process.env.CARTELERA_FIXTURES; // carpeta con páginas guardadas, solo para pruebas
 
