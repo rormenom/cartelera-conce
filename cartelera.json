@@ -128,7 +128,8 @@
     }
   ],
   "notas": [
-    "Casa del Arte UdeC: su sitio no respondió hoy; se muestra la última información disponible."
+    "Casa del Arte UdeC: su sitio no respondió hoy; se muestra la última información disponible.",
+    "Alianza Francesa: su sitio no respondió hoy; se muestra la última información disponible."
   ],
   "_diagnostico": {
     "Ticketmaster: Once": "https://www.ticketmaster.cl/event/lunes-cinematograficos-teatro-universidad-de-concepcion-once: HTTP 403",
@@ -139,8 +140,8 @@
     "Teatro Biobío (sitio)": "ok: 2 funciones, 1 exposiciones",
     "UCSC": "ok: 0 funciones, 0 exposiciones",
     "Casa del Arte UdeC": "error: https://pinacoteca.udec.cl/wp-json/wp/v2/expos_pinacoteca?per_page=30&_fields=id,title,content,link,class_list: fetch failed",
-    "Alianza Francesa (API)": "no disponible: https://www.afconcepcion.cl/wp-json/tribe/events/v1/events?start_date=2026-12-25&end_date=2027-01-07%2023:59&per_page=50: HTTP 404",
-    "Alianza Francesa": "ok: 0 funciones, 0 exposiciones",
+    "Alianza Francesa (API)": "no disponible: https://www.afconcepcion.cl/wp-json/tribe/events/v1/events?start_date=2026-12-25&end_date=2027-01-07%2023:59&per_page=50: fetch failed",
+    "Alianza Francesa": "error: https://www.afconcepcion.cl/eventos/: fetch failed",
     "Galería de la Historia": "ok: 0 funciones, 2 exposiciones",
     "Agenda concepcioncultural.cl": "ok: 0 funciones en el Teatro UdeC, 0 nuevas"
   },
