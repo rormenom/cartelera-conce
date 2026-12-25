@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-24",
+  "actualizado": "2026-12-25",
   "lugares": {
     "tbb": {
       "nombre": "Teatro Biobío",
@@ -52,6 +52,17 @@
       "tipo": "",
       "precio": "",
       "url": "https://teatrobiobio.cl/escuela-laburtorio-faeep/"
+    },
+    {
+      "fecha": "2027-01-07",
+      "hora": "19:00",
+      "lugar": "tbb",
+      "sala": "Sala Principal",
+      "titulo": "Cascanueces: Ballet de Santiago",
+      "detalle": "",
+      "tipo": "Danza",
+      "precio": "$22.142 – $53.141",
+      "url": "https://ticketplus.cl/events/cascanueces-ballet-de-santiago"
     }
   ],
   "exposiciones": [
@@ -124,11 +135,11 @@
     "Ticketmaster: Funny Games": "https://www.ticketmaster.cl/event/lunes-cinematograficos-teatro-universidad-de-concepcion-funny-games: HTTP 403",
     "Ticketmaster: Romeo + Julieta": "https://www.ticketmaster.cl/event/lunes-cinematograficos-teatro-universidad-de-concepcion-romeo-y-julieta: HTTP 403",
     "Ticketmaster: Concierto de Verano": "https://www.ticketmaster.cl/event/concierto-de-verano-novena-sinfonia-de-beethoven-teatro-universidad-de-concepcion: HTTP 403",
-    "Ticketplus/Corcudec": "ok: 0 funciones, 0 exposiciones",
+    "Ticketplus/Corcudec": "ok: 1 funciones, 0 exposiciones",
     "Teatro Biobío (sitio)": "ok: 2 funciones, 1 exposiciones",
     "UCSC": "ok: 0 funciones, 0 exposiciones",
     "Casa del Arte UdeC": "error: https://pinacoteca.udec.cl/wp-json/wp/v2/expos_pinacoteca?per_page=30&_fields=id,title,content,link,class_list: fetch failed",
-    "Alianza Francesa (API)": "no disponible: https://www.afconcepcion.cl/wp-json/tribe/events/v1/events?start_date=2026-12-24&end_date=2027-01-06%2023:59&per_page=50: HTTP 404",
+    "Alianza Francesa (API)": "no disponible: https://www.afconcepcion.cl/wp-json/tribe/events/v1/events?start_date=2026-12-25&end_date=2027-01-07%2023:59&per_page=50: HTTP 404",
     "Alianza Francesa": "ok: 0 funciones, 0 exposiciones",
     "Galería de la Historia": "ok: 0 funciones, 2 exposiciones",
     "Agenda concepcioncultural.cl": "ok: 0 funciones en el Teatro UdeC, 0 nuevas"
