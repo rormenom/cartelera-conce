@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-29",
+  "actualizado": "2026-12-30",
   "lugares": {
     "tbb": {
       "nombre": "Teatro Biobío",
@@ -107,6 +107,28 @@
       "tipo": "Teatro",
       "precio": "",
       "url": "https://ucsc.cl/eventos/teatro-familiar-los-tres-chanchitos-con-la-compania-de-teatro-el-rostro/"
+    },
+    {
+      "fecha": "2027-01-12",
+      "hora": "15:30",
+      "lugar": "ucsc",
+      "sala": "Sala de Exposiciones, Centro de Extensión UCSC, Campus San Andrés",
+      "titulo": "Taller “Activa el patrimonio. Comunidad, gestión y participación”",
+      "detalle": "",
+      "tipo": "",
+      "precio": "",
+      "url": "https://ucsc.cl/eventos/taller-activa-el-patrimonio-comunidad-gestion-y-participacion/"
+    },
+    {
+      "fecha": "2027-01-12",
+      "hora": "17:00",
+      "lugar": "ucsc",
+      "sala": "Teatro UCSC",
+      "titulo": "Obra de teatro “Que llueve, que llueva”. Cuentacuentos y música con la compañía La Cuerda",
+      "detalle": "",
+      "tipo": "Música",
+      "precio": "",
+      "url": "https://ucsc.cl/eventos/obra-de-teatro-que-llueve-que-llueva-cuentacuentos-y-musica-con-la-compania-la-cuerda/"
     }
   ],
   "exposiciones": [
@@ -181,9 +203,9 @@
     "Ticketmaster: Concierto de Verano": "https://www.ticketmaster.cl/event/concierto-de-verano-novena-sinfonia-de-beethoven-teatro-universidad-de-concepcion: HTTP 403",
     "Ticketplus/Corcudec": "ok: 3 funciones, 0 exposiciones",
     "Teatro Biobío (sitio)": "ok: 2 funciones, 1 exposiciones",
-    "UCSC": "ok: 2 funciones, 0 exposiciones",
+    "UCSC": "ok: 4 funciones, 0 exposiciones",
     "Casa del Arte UdeC": "error: https://pinacoteca.udec.cl/wp-json/wp/v2/expos_pinacoteca?per_page=30&_fields=id,title,content,link,class_list: fetch failed",
-    "Alianza Francesa (API)": "no disponible: https://www.afconcepcion.cl/wp-json/tribe/events/v1/events?start_date=2026-12-29&end_date=2027-01-11%2023:59&per_page=50: HTTP 404",
+    "Alianza Francesa (API)": "no disponible: https://www.afconcepcion.cl/wp-json/tribe/events/v1/events?start_date=2026-12-30&end_date=2027-01-12%2023:59&per_page=50: HTTP 404",
     "Alianza Francesa": "ok: 0 funciones, 0 exposiciones",
     "Galería de la Historia": "ok: 0 funciones, 2 exposiciones",
     "Agenda concepcioncultural.cl": "ok: 0 funciones en el Teatro UdeC, 0 nuevas"
