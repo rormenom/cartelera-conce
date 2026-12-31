@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-30",
+  "actualizado": "2026-12-31",
   "lugares": {
     "tbb": {
       "nombre": "Teatro Biobío",
@@ -129,6 +129,28 @@
       "tipo": "Música",
       "precio": "",
       "url": "https://ucsc.cl/eventos/obra-de-teatro-que-llueve-que-llueva-cuentacuentos-y-musica-con-la-compania-la-cuerda/"
+    },
+    {
+      "fecha": "2027-01-13",
+      "hora": "12:00",
+      "lugar": "ucsc",
+      "sala": "Sala de Exposiciones, Centro de Extensión UCSC",
+      "titulo": "Charla sobre derecho de autor y cultura “Crear también es un derecho”",
+      "detalle": "",
+      "tipo": "Conversatorio",
+      "precio": "",
+      "url": "https://ucsc.cl/eventos/charla-sobre-derecho-de-autor-y-cultura-crear-tambien-es-un-derecho/"
+    },
+    {
+      "fecha": "2027-01-13",
+      "hora": "20:00",
+      "lugar": "ucsc",
+      "sala": "Teatro UCSC",
+      "titulo": "Obra de teatro “Un vuelo sin despegue” con el elenco de teatro de trabajadores y Alumni UCSC",
+      "detalle": "",
+      "tipo": "Teatro",
+      "precio": "",
+      "url": "https://ucsc.cl/eventos/obra-de-teatro-un-vuelo-sin-despegue-con-el-elenco-de-teatro-de-trabajadores-y-alumni-ucsc/"
     }
   ],
   "exposiciones": [
@@ -203,7 +225,7 @@
     "Ticketmaster: Concierto de Verano": "https://www.ticketmaster.cl/event/concierto-de-verano-novena-sinfonia-de-beethoven-teatro-universidad-de-concepcion: HTTP 403",
     "Ticketplus/Corcudec": "ok: 3 funciones, 0 exposiciones",
     "Teatro Biobío (sitio)": "ok: 2 funciones, 1 exposiciones",
-    "UCSC": "ok: 4 funciones, 0 exposiciones",
+    "UCSC": "ok: 6 funciones, 0 exposiciones",
     "Casa del Arte UdeC": "error: https://pinacoteca.udec.cl/wp-json/wp/v2/expos_pinacoteca?per_page=30&_fields=id,title,content,link,class_list: fetch failed",
     "Alianza Francesa": "ok: 0 funciones, 0 exposiciones",
     "Galería de la Historia": "ok: 0 funciones, 2 exposiciones",
