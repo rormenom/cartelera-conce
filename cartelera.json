@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-01",
+  "actualizado": "2027-01-02",
   "lugares": {
     "tbb": {
       "nombre": "Teatro Biobío",
@@ -151,6 +151,17 @@
       "tipo": "Teatro",
       "precio": "",
       "url": "https://ucsc.cl/eventos/obra-de-teatro-un-vuelo-sin-despegue-con-el-elenco-de-teatro-de-trabajadores-y-alumni-ucsc/"
+    },
+    {
+      "fecha": "2027-01-15",
+      "hora": "20:00",
+      "lugar": "tbb",
+      "sala": "Sala Principal",
+      "titulo": "Mi madre nada: CONCE A MIL",
+      "detalle": "",
+      "tipo": "",
+      "precio": "$7.750 – $11.071",
+      "url": "https://ticketplus.cl/events/mi-madre-nada-conce-a-mil"
     }
   ],
   "exposiciones": [
@@ -223,7 +234,7 @@
     "Ticketmaster: Funny Games": "https://www.ticketmaster.cl/event/lunes-cinematograficos-teatro-universidad-de-concepcion-funny-games: HTTP 403",
     "Ticketmaster: Romeo + Julieta": "https://www.ticketmaster.cl/event/lunes-cinematograficos-teatro-universidad-de-concepcion-romeo-y-julieta: HTTP 403",
     "Ticketmaster: Concierto de Verano": "https://www.ticketmaster.cl/event/concierto-de-verano-novena-sinfonia-de-beethoven-teatro-universidad-de-concepcion: HTTP 403",
-    "Ticketplus/Corcudec": "ok: 3 funciones, 0 exposiciones",
+    "Ticketplus/Corcudec": "ok: 4 funciones, 0 exposiciones",
     "Teatro Biobío (sitio)": "ok: 2 funciones, 1 exposiciones",
     "UCSC": "ok: 6 funciones, 0 exposiciones",
     "Casa del Arte UdeC": "error: https://pinacoteca.udec.cl/wp-json/wp/v2/expos_pinacoteca?per_page=30&_fields=id,title,content,link,class_list: fetch failed",
